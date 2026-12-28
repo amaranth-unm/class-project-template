@@ -26,7 +26,7 @@ essays/
 index.md            ← auto-generated card grid from essays/
 about.md            ← course/project description
 instructions.md     ← this class's own page: the assignment, the folder to copy, the due date
-docs/               ← full Xanthan documentation (synced from framework)
+docs/               ← full Xanthan documentation
 ```
 
 The homepage card grid is driven by a Liquid query over all pages under `essays/` — no config changes needed as projects are added:
@@ -69,7 +69,7 @@ The steps every class shares are in the bundled documentation, written once:
 2. Enable GitHub Pages in your repo settings (source: **Deploy from a branch**, then `main`)
 3. Edit `index.md` and `about.md` for your course
 4. Update `_data/nav-top.yml` if you want to adjust navigation
-5. Update `_config.yml` (at minimum, set `title` and `baseurl`)
+5. Set your site's `title` in `_config.yml`
 6. Read `docs/teaching/` before the first class, fill in `instructions.md`, and send students to it
 
 ---
@@ -86,7 +86,7 @@ This template is one of five maintained distributions of the Xanthan framework. 
 | [Museum Exhibit](https://github.com/xanthan-web/museum-exhibit-template) | Objects curated into themed rooms, with essays and guided routes |
 | [ScrollStory](https://github.com/xanthan-web/scrollstory-template) | Single immersive scrolling narrative |
 
-Framework updates (components, layouts, CSS, docs) are synced from the main [Xanthan](https://github.com/xanthan-web/xanthan-web.github.io) repository via GitHub Actions. `XANTHAN_CHANGELOG.md` tracks what changed with each sync. Template-specific files (`_config.yml`, nav data, content pages) are not overwritten by syncs.
+Your copy is yours, and it stays as it is: later changes to Xanthan do not reach it. [Site Structure](https://xanthan-web.github.io/docs/reference/site-structure#getting-a-newer-version-of-xanthan) explains how to bring in a newer version if you want one. `XANTHAN_CHANGELOG.md` lists what has changed in the framework.
 
 All Xanthan components are available in this template — the full component library is documented in `docs/reference/component-library`.
 
