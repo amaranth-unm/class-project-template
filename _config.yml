@@ -7,6 +7,7 @@ title: Class Project Template
 exclude:
   - AGENTS.md
   - CLAUDE.md
+  - XANTHAN_CHANGELOG.md
   - .sass-cache
   - .jekyll-cache
   - gemfiles
