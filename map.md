@@ -11,4 +11,4 @@ layout: default
   here. The Navigation guide, under Interactive Maps, has the settings.
 {% endcomment %}
 
-{% include nav/map.html folder="essays" height="70vh" %}
+{% include nav/map.html id="page-map" folder="essays" height="70vh" %}
